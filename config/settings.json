@@ -1,0 +1,5 @@
+{
+    "baseUrl": "https://demo.vercel.store/",
+    "apiBaseUrl": "https://jsonplaceholder.typicode.com",
+    "perfThresholdMs": 3000
+}
